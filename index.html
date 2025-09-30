@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic: Đề Xuất Xây Dựng Hệ Thống E-commerce Mới</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 380px;
+            }
+        }
+        .flow-line {
+            position: relative;
+            background-color: #A1D4E9;
+        }
+        .flow-line::after {
+            content: '▶';
+            position: absolute;
+            right: -14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #004AAD;
+            font-size: 16px;
+        }
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #0079C2;
+            transform: translateX(-50%);
+        }
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: #004AAD;
+            border: 4px solid #f8fafc;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-[#004AAD]">Đề Xuất Nâng Cấp Hệ Thống E-commerce</h1>
+            <p class="mt-2 text-lg text-gray-600">Xây dựng nền tảng mới: An toàn - Linh hoạt - Bền vững cho tương lai</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <section id="architecture" class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-2 text-[#004AAD]">Kiến Trúc Hệ Thống Tổng Quát</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">Chúng ta sẽ áp dụng kiến trúc <span class="font-semibold text-[#0079C2]">Headless Commerce</span> hiện đại, tách biệt "não bộ" xử lý và "giao diện" người dùng để tối ưu sự linh hoạt và khả năng mở rộng.</p>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                    
+                    <div class="flex flex-col items-center text-center w-full md:w-auto">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-[#A1D4E9] text-[#004AAD] p-4 rounded-lg shadow-md font-semibold">📱 Mobile App</div>
+                            <div class="bg-[#A1D4E9] text-[#004AAD] p-4 rounded-lg shadow-md font-semibold">🖥️ Admin Panel</div>
+                            <div class="bg-[#A1D4E9] text-[#004AAD] p-4 rounded-lg shadow-md font-semibold col-span-1 sm:col-span-2">🌐 Website Bán Hàng</div>
+                        </div>
+                        <div class="mt-4 text-sm font-medium text-gray-500 uppercase tracking-wider">"CÁI ĐẦU" (Giao diện)</div>
+                    </div>
+
+                    <div class="w-24 h-1 bg-[#A1D4E9] md:w-1 md:h-24 flow-line transform md:rotate-0 rotate-90"></div>
+
+                    <div class="text-center p-6 bg-[#004AAD] text-white rounded-xl shadow-2xl">
+                        <div class="text-2xl font-bold">BACKEND</div>
+                        <div class="text-sm text-[#A1D4E9]">(API Gateway)</div>
+                        <p class="text-xs mt-2 max-w-xs">Xử lý toàn bộ nghiệp vụ: Sản phẩm, Đơn hàng, Khuyến mãi, Người dùng...</p>
+                        <div class="mt-2 text-sm font-medium text-[#A1D4E9] uppercase tracking-wider">"CÁI THÂN" (Não bộ)</div>
+                    </div>
+
+                </div>
+                 <p class="text-center text-gray-600 mt-8 text-sm md:text-base">Mô hình này cho phép Backend xây dựng một lần và phục vụ cho nhiều giao diện khác nhau, giúp đội ngũ phát triển độc lập và nhanh chóng.</p>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 text-[#004AAD]">Lựa Chọn Công Nghệ Tối Ưu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center">
+                    <div class="text-6xl mb-4">📱</div>
+                    <h3 class="text-xl font-bold text-[#0079C2]">Mobile App</h3>
+                    <p class="font-semibold text-2xl my-2">React Native</p>
+                    <p class="text-gray-600">Viết code 1 lần, chạy trên cả iOS & Android, tiết kiệm 50% nguồn lực cho đội ngũ chỉ có 1 lập trình viên.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center">
+                    <div class="text-6xl mb-4">⚙️</div>
+                    <h3 class="text-xl font-bold text-[#0079C2]">Admin Panel</h3>
+                    <p class="font-semibold text-2xl my-2">React.js (Next.js)</p>
+                    <p class="text-gray-600">Đồng bộ công nghệ với Mobile App. Xây dựng giao diện quản trị nhanh chóng với các thư viện UI có sẵn.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center">
+                     <div class="text-6xl mb-4">🧠</div>
+                    <h3 class="text-xl font-bold text-[#0079C2]">Backend & API</h3>
+                    <p class="font-semibold text-2xl my-2">Node.js (NestJS)</p>
+                    <p class="text-gray-600">Hiệu suất cao, phát triển nhanh với cấu trúc vững chắc, dễ bảo trì và mở rộng trong tương lai.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center">
+                    <div class="text-6xl mb-4">🗃️</div>
+                    <h3 class="text-xl font-bold text-[#0079C2]">Cơ Sở Dữ Liệu</h3>
+                    <p class="font-semibold text-2xl my-2">PostgreSQL & Redis</p>
+                    <p class="text-gray-600">Kết hợp sự ổn định của PostgreSQL cho dữ liệu chính và tốc độ của Redis cho caching, tối ưu hiệu năng hệ thống.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center md:col-span-2 lg:col-span-1">
+                     <div class="text-6xl mb-4">☁️</div>
+                    <h3 class="text-xl font-bold text-[#0079C2]">Hạ Tầng & Triển Khai</h3>
+                    <p class="font-semibold text-2xl my-2">Cloud (AWS/GCP) & Docker</p>
+                    <p class="text-gray-600">Sử dụng điện toán đám mây để tự động co giãn theo lưu lượng truy cập và Docker để đảm bảo môi trường nhất quán.</p>
+                </div>
+                
+                 <div class="bg-white rounded-lg shadow-lg p-6 md:col-span-2 lg:col-span-1 flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-[#0079C2] text-center mb-4">Hệ Sinh Thái Đồng Nhất</h3>
+                    <div class="chart-container !h-64">
+                        <canvas id="techSynergyChart"></canvas>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4 text-sm">Việc sử dụng JavaScript/TypeScript trên toàn hệ thống giúp đội ngũ linh hoạt và dễ dàng hỗ trợ lẫn nhau.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="investment" class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 text-[#004AAD]">Dự Phóng Đầu Tư & Lộ Trình</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-center text-[#0079C2] mb-4">Ước Tính Chi Phí Xây Dựng MVP (4-6 Tháng)</h3>
+                    <div class="chart-container">
+                        <canvas id="costChart"></canvas>
+                    </div>
+                     <p class="text-center text-gray-600 mt-4 text-sm">Đây là chi phí để xây dựng và sở hữu tài sản công nghệ, không phải chi phí vận hành.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-center text-[#0079C2] mb-6">Lộ Trình Triển Khai</h3>
+                    <div class="relative px-4">
+                        <div class="timeline-line"></div>
+
+                        <div class="relative mb-12">
+                            <div class="timeline-dot" style="top: 0;"></div>
+                            <div class="ml-12 pl-4 text-left">
+                                <span class="bg-[#0079C2] text-white font-semibold py-1 px-3 rounded-md text-sm">Giai đoạn 1</span>
+                                <p class="text-lg font-bold mt-2">Nền Móng & MVP</p>
+                                <p class="text-gray-500 font-medium">3 - 4 Tháng</p>
+                                <ul class="list-disc list-inside text-gray-600 mt-2 text-sm space-y-1">
+                                    <li>Thiết kế UI/UX luồng chính</li>
+                                    <li>Xây dựng Backend & các tính năng cốt lõi</li>
+                                    <li>Xây dựng Mobile App và Admin Panel cơ bản</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <div class="timeline-dot" style="top: 0;"></div>
+                            <div class="ml-12 pl-4 text-left">
+                                <span class="bg-[#49A4D3] text-white font-semibold py-1 px-3 rounded-md text-sm">Giai đoạn 2</span>
+                                <p class="text-lg font-bold mt-2">Hoàn Thiện & Vận Hành</p>
+                                <p class="text-gray-500 font-medium">2 - 3 Tháng</p>
+                                <ul class="list-disc list-inside text-gray-600 mt-2 text-sm space-y-1">
+                                    <li>Tích hợp cổng thanh toán, vận chuyển</li>
+                                    <li>Phát triển các tính năng marketing nâng cao</li>
+                                    <li>Phát hành ứng dụng lên App/Play Store</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="bg-[#004AAD] text-white mt-8">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <h2 class="text-2xl font-bold mb-4">Kết Luận: Một Khoản Đầu Tư Chiến Lược</h2>
+            <p class="max-w-4xl mx-auto">Phương án này đòi hỏi sự đầu tư nghiêm túc ban đầu, nhưng sẽ mang lại một nền tảng vững chắc, an toàn và hoàn toàn thuộc quyền sở hữu của công ty. Đây là bước đi cần thiết để giải quyết triệt để rủi ro và mở ra cơ hội tăng trưởng không giới hạn trong tương lai.</p>
+        </div>
+    </footer>
+
+    <script>
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const techSynergyCtx = document.getElementById('techSynergyChart').getContext('2d');
+        new Chart(techSynergyCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Hệ sinh thái JavaScript/TypeScript', 'Khác (Database, Hạ tầng)'],
+                datasets: [{
+                    data: [80, 20],
+                    backgroundColor: ['#0079C2', '#A1D4E9'],
+                    borderColor: '#ffffff',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                cutout: '60%'
+            }
+        });
+
+        const costCtx = document.getElementById('costChart').getContext('2d');
+        new Chart(costCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Ước tính Thấp (650tr)', 'Ước tính Cao (1.05 tỷ)'],
+                datasets: [
+                    {
+                        label: 'Chi phí Nhân sự (triệu VNĐ)',
+                        data: [600, 1000],
+                        backgroundColor: '#0079C2',
+                    },
+                    {
+                        label: 'Chi phí Hạ tầng (triệu VNĐ)',
+                        data: [50, 50],
+                        backgroundColor: '#49A4D3',
+                    }
+                ]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        stacked: true,
+                        title: {
+                            display: true,
+                            text: 'Tổng chi phí (triệu VNĐ)'
+                        }
+                    },
+                    y: {
+                        stacked: true
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
